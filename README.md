@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Java / Spring Batch partitioning example created by **Ana Villagrán Ibarra** for enterprise backend courses. Kept public and archived.
+
+---
+
 # Proyecto Spring Batch - Particiones en Spring batch
 Este proyecto es una solución de procesamiento de datos con Spring Batch que utiliza particiones para procesar archivos CSV de ventas de manera eficiente. Cada partición lee y transforma un subconjunto de datos de ventas, generando un informe consolidado con totales por producto y un archivo de errores para los registros que no cumplen los criterios establecidos. La configuración de particiones permite distribuir el procesamiento de datos en paralelo, optimizando el rendimiento y asegurando una ejecución precisa, en la que se reportan errores de manera clara para cada partición. Esta arquitectura es ideal para manejar grandes volúmenes de datos con eficiencia y precisión.
 
